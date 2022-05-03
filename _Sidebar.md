@@ -1,3 +1,3 @@
 * [[Moodle]]
-     * [[Moodler]]
+ * [[Moodler]]
 * Moodle-asioita
