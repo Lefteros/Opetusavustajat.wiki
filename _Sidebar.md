@@ -1,2 +1,2 @@
-* Moodle
+* [[Moodle]]
 * Moodle-asioita
