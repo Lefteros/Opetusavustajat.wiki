@@ -14,6 +14,9 @@ Testataa markdown syntaksii:
 1. Ordered lista
 2. Onko ordered?
 
+1) Ordered
+2) lol
+
 > Tekeeks tää mitää?
 
 Ent mitt näyttää *töö* entö **tää**
